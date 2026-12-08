@@ -1,0 +1,125 @@
+{
+  "master_resolution" : "1024x1024",
+  "state_count" : 13,
+  "states" : [
+    {
+      "hotspot_256" : [
+        25,
+        18
+      ],
+      "id" : 1,
+      "master" : "normal_select.png",
+      "name_zh" : "01 正常选择"
+    },
+    {
+      "hotspot_256" : [
+        58,
+        162
+      ],
+      "id" : 2,
+      "master" : "text_select.png",
+      "name_zh" : "02 文本选择"
+    },
+    {
+      "hotspot_256" : [
+        46,
+        62
+      ],
+      "id" : 3,
+      "master" : "link_select.png",
+      "name_zh" : "03 链接选择"
+    },
+    {
+      "hotspot_256" : [
+        26,
+        24
+      ],
+      "id" : 4,
+      "master" : "working_in_background.png",
+      "name_zh" : "04 后台运行"
+    },
+    {
+      "hotspot_256" : [
+        92,
+        128
+      ],
+      "id" : 5,
+      "master" : "vertical_resize.png",
+      "name_zh" : "05 垂直调整"
+    },
+    {
+      "hotspot_256" : [
+        128,
+        156
+      ],
+      "id" : 6,
+      "master" : "horizontal_resize.png",
+      "name_zh" : "06 水平调整"
+    },
+    {
+      "hotspot_256" : [
+        128,
+        128
+      ],
+      "id" : 7,
+      "master" : "diagonal_resize_nwse.png",
+      "name_zh" : "07 斜向调整 ↖↘"
+    },
+    {
+      "hotspot_256" : [
+        128,
+        128
+      ],
+      "id" : 8,
+      "master" : "diagonal_resize_nesw.png",
+      "name_zh" : "08 斜向调整 ↙↗"
+    },
+    {
+      "hotspot_256" : [
+        128,
+        174
+      ],
+      "id" : 9,
+      "master" : "move.png",
+      "name_zh" : "09 移动抓手"
+    },
+    {
+      "hotspot_256" : [
+        17,
+        87
+      ],
+      "id" : 10,
+      "master" : "help_select.png",
+      "name_zh" : "10 帮助选择"
+    },
+    {
+      "hotspot_256" : [
+        128,
+        128
+      ],
+      "id" : 11,
+      "master" : "unavailable.png",
+      "name_zh" : "11 不可用"
+    },
+    {
+      "hotspot_256" : [
+        118,
+        182
+      ],
+      "id" : 12,
+      "master" : "busy.png",
+      "name_zh" : "12 忙碌等待"
+    },
+    {
+      "hotspot_256" : [
+        128,
+        180
+      ],
+      "id" : 13,
+      "master" : "precision_select.png",
+      "name_zh" : "13 精确选择"
+    }
+  ],
+  "theme" : "小八鼠标光标套装 \/ Hachiware Cursors",
+  "platform" : "macOS"
+}
