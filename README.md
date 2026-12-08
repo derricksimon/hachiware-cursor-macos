@@ -14,6 +14,14 @@
 
 ## 快速安装
 
+### 方式一：直接下载预编译 App（推荐）
+
+1. 前往 [Releases 页面](https://github.com/derricksimon/hachiware-cursor-macos/releases/latest) 下载 `HachiwareCursor-macOS-v1.1.0.zip` 并解压。
+2. 将 `小八鼠标指针.app` 拖入「应用程序」文件夹（或桌面）后双击打开，点击「启用小八指针」即可。
+   - 如首次打开提示未公证开发者，可在「系统设置 → 隐私与安全性」底部点击「仍要打开」。
+
+### 方式二：源码一键编译安装
+
 需要 macOS（建议 macOS 13+，已针对 macOS 26 Tahoe 验证）和 Xcode Command Line Tools（如未安装可先运行 `xcode-select --install`）。
 
 ```bash
@@ -80,3 +88,8 @@ hachiware-cursor-macos/
 
 - 灵感参考 [`65636/naiwa-cursor`](https://github.com/65636/naiwa-cursor)
 - macOS 26 Tahoe 私有 CoreGraphics / SkyLight 光标注册机制参考 [`writronic/MaCursor`](https://github.com/writronic/MaCursor) 与 [`Mousecape`](https://github.com/alexzielenski/Mousecape) 社区方案
+
+## 开源协议与说明
+
+- 本项目源码采用 [MIT License](LICENSE) 开源。
+- 光标贴纸美术风格为同人二次创作，仅供个人免费非商业桌面美化与学习交流使用。
